@@ -1,0 +1,6 @@
+*.mp3
+*.m4a
+*.wav
+*.aiff
+build/
+.DS_Store
