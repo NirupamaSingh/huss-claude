@@ -4,3 +4,4 @@
 *.aiff
 build/
 .DS_Store
+!sounds/huss.mp3

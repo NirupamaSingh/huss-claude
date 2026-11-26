@@ -10,10 +10,9 @@ Plays the **"huss huss huss"** sound while Claude is thinking, in the Claude des
 git clone https://github.com/NirupamaSingh/huss-claude.git
 cd huss-claude
 ./install.sh
-./get-sound.sh      # optional: grabs the real huss huss clip (needs yt-dlp + ffmpeg)
 ```
 
-Without `get-sound.sh` you get a robot voice saying "huss huss huss". You can also drop any clip at `~/.claude/huss/huss.mp3`.
+The huss huss clip comes with the repo, so there's nothing else to download. To use a different sound, drop any clip at `~/.claude/huss/huss.mp3` (the installer won't overwrite it).
 
 **Allow HussButton** when macOS asks for Accessibility permission. That's how it notices Chat replies. If you missed the prompt, go to System Settings → Privacy & Security → Accessibility and turn on HussButton.
 
@@ -27,10 +26,9 @@ In PowerShell:
 git clone https://github.com/NirupamaSingh/huss-claude.git
 cd huss-claude
 powershell -ExecutionPolicy Bypass -File windows\install.ps1
-powershell -ExecutionPolicy Bypass -File windows\get-sound.ps1   # optional, needs: winget install yt-dlp.yt-dlp Gyan.FFmpeg
 ```
 
-No extra permission is needed for the Chat tab on Windows. Without the clip you get the Windows voice saying "huss huss huss". Everything lives in `%USERPROFILE%\.claude\huss`.
+No extra permission is needed for the Chat tab on Windows. The clip comes with the repo. Everything lives in `%USERPROFILE%\.claude\huss`.
 
 ## Using it
 
@@ -88,7 +86,7 @@ This removes the button, the login item, the hooks (other hooks are left alone) 
 
 ## About the sound
 
-This repo ships no audio. `get-sound.sh` downloads the clip from YouTube onto your own machine for personal use; the clip belongs to its creator.
+`sounds/huss.mp3` is a 1.7-second clip of the trending "huss huss" sound from [this video](https://www.youtube.com/watch?v=cQ43lBq5F2M). It belongs to its creator. If you want a fresh copy, `./get-sound.sh` (or `windows\get-sound.ps1`) downloads and trims it again, which needs yt-dlp and ffmpeg.
 
 ## License
 

@@ -12,6 +12,9 @@ Step "1/4 Copying huss to $Dir"
 New-Item -ItemType Directory -Force -Path $Dir | Out-Null
 Copy-Item (Join-Path $Here 'huss.ps1') $Dir -Force
 Copy-Item (Join-Path $Here 'HussButton.ps1') $Dir -Force
+# Use the bundled clip unless you already have your own.
+$own = @('mp3', 'm4a', 'wav') | Where-Object { Test-Path (Join-Path $Dir "huss.$_") }
+if (-not $own) { Copy-Item (Join-Path (Split-Path $Here) 'sounds\huss.mp3') (Join-Path $Dir 'huss.mp3') -Force }
 $labels = Join-Path $Dir 'chat-labels'
 if (-not (Test-Path $labels)) {
     $text = "# Names of the button Claude shows while a Chat reply is being written.`n" +

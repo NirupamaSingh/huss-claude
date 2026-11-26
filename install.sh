@@ -17,6 +17,9 @@ say_step "1/4 Copying the sound script to $DIR"
 mkdir -p "$DIR"
 cp "$REPO/scripts/huss.sh" "$DIR/huss.sh"
 chmod +x "$DIR/huss.sh"
+# Use the bundled clip unless you already have your own.
+have=""; for f in "$DIR"/huss.{mp3,m4a,wav,aiff}; do [ -f "$f" ] && have=1; done
+[ -n "$have" ] || cp "$REPO/sounds/huss.mp3" "$DIR/huss.mp3"
 [ -f "$DIR/chat-labels" ] || printf '# Names of the button Claude shows while a Chat reply is being written.\n# One per line. Check yours with: %s --dump\nstop response\nstop generating\nstop streaming\nstop\n' "$APP/Contents/MacOS/HussButton" > "$DIR/chat-labels"
 
 say_step "2/4 Building the floating 🎤 button"
