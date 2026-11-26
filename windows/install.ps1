@@ -56,7 +56,7 @@ $clip = @('mp3', 'm4a', 'wav') | ForEach-Object { Join-Path $Dir "huss.$_" } | W
 if ($clip) { Write-Host "Done. Your sound clip is in place." -ForegroundColor Green }
 else {
     Write-Host "Done. No sound clip yet, so you'll hear a robot voice saying 'huss huss huss'." -ForegroundColor Green
-    Write-Host "   Add the real one with windows\get-sound.ps1, or drop your own clip at $Dir\huss.mp3"
+    Write-Host "   Drop a clip at $Dir\huss.mp3 to fix that."
 }
 Write-Host ""
 Write-Host "- Code tab: works in new Claude Code sessions."

@@ -86,7 +86,7 @@ This removes the button, the login item, the hooks (other hooks are left alone) 
 
 ## About the sound
 
-`sounds/huss.mp3` is a 1.7-second clip of the trending "huss huss" sound from [this video](https://www.youtube.com/watch?v=cQ43lBq5F2M). It belongs to its creator. If you want a fresh copy, `./get-sound.sh` (or `windows\get-sound.ps1`) downloads and trims it again, which needs yt-dlp and ffmpeg.
+`sounds/huss.mp3` is a 1.7-second clip of the trending "huss huss" sound from [this video](https://www.youtube.com/watch?v=cQ43lBq5F2M). It belongs to its creator.
 
 ## License
 

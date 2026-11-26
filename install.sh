@@ -75,7 +75,7 @@ if [ -n "$clip" ]; then
   echo "✅ Done. Your sound clip is in place."
 else
   echo "✅ Done. No sound clip yet, so you'll hear a robot voice saying \"huss huss huss\"."
-  echo "   Add the real one with ./get-sound.sh, or drop your own clip at $DIR/huss.mp3"
+  echo "   Drop a clip at $DIR/huss.mp3 to fix that."
 fi
 echo
 echo "• Code tab: works in new Claude Code sessions."
