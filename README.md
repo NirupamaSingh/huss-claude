@@ -2,12 +2,12 @@
 
 Plays the **"huss huss huss"** sound while Claude is thinking, in the Claude desktop app's **Chat** and **Code** tabs. A small floating 🎤 sits over Claude (and only Claude) so you can mute it in one click.
 
+> **macOS only** for now. Windows isn't supported yet.
+
 ## Install
 
-macOS only.
-
 ```bash
-git clone https://github.com/<you>/huss-claude.git
+git clone https://github.com/NirupamaSingh/huss-claude.git
 cd huss-claude
 ./install.sh
 ./get-sound.sh      # optional: grabs the real huss huss clip (needs yt-dlp + ffmpeg)
